@@ -1,2 +1,2 @@
 # Sex-and-Species-Differences-in-CHC-Profiles-of-Athalia-rosae-and-Phaedon-cochleariae
-This project examines sex and species differences in cuticular hydrocarbon profiles of Athalia rosae and Phaedon cochleariae using GC-FID and multivariate analysis, highlighting the role of chemical traits in insect communication and ecology.
+This study investigates variation in cuticular hydrocarbon profiles between sexes and between two non-model insect species, Athalia rosae and Phaedon cochleariae. Using GC-FID and multivariate statistical analyses, the project reveals significant differences in CHC richness, diversity, and composition, emphasizing the ecological and communicative importance of chemical traits.
